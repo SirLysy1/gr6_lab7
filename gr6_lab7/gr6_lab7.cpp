@@ -98,7 +98,7 @@ int main()
 		}*/
 
 	/*ZADANIE 4*/
-		srand(time(NULL));
+		/*srand(time(NULL));
 		int n = 10;
 		int* tab = new int[n];
 		for (int i = 0; i < n; i++) {
@@ -111,5 +111,5 @@ int main()
 			s += tab[i];
 		}
 		double sa = s / n;
-		cout << "Srednia arytmetyczna: " << sa << endl;
+		cout << "Srednia arytmetyczna: " << sa << endl;*/
 }
